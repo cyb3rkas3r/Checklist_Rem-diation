@@ -82,11 +82,8 @@ Elle ne remplace ni une méthodologie DFIR ni les guides officiels (voir les ré
 
 ## Références
 
-- Microsoft Threat Intelligence, "Storm-0501's evolving techniques lead to cloud-based ransomware", 27/08/2025.
-- Todyl, "Stolen App Credentials, Real Access" (campagne Key Eater), 03/11/2026, mis à jour le 25/11/2026.
-- Palo Alto Networks Unit 42, "Inside AD CS Escalation", 11/05/2026.
-- CISA / FBI, avis AA23-320A sur Scattered Spider, mis à jour en juillet 2025.
-- ASD / CISA, "Detecting and mitigating Active Directory compromises".
-- Documentation Microsoft Learn sur la rétention des journaux Entra ID et la révocation des sessions.
-
-Les références ci-dessus sont à relier par leurs liens officiels avant publication.
+- Microsoft Threat Intelligence, [Storm-0501's evolving techniques lead to cloud-based ransomware](https://www.microsoft.com/en-us/security/blog/2025/08/27/storm-0501s-evolving-techniques-lead-to-cloud-based-ransomware/), 27/08/2025.
+- Todyl, [Stolen App Credentials, Real Access](https://www.todyl.com/blog/stolen-app-credentials-real-access-an-actor-is-signing-into-entra-id-and-azure-devops-as-your-workloads) (campagne Key Eater), 03/11/2026, mis à jour le 25/11/2026.
+- Palo Alto Networks Unit 42, [Inside AD CS Escalation](https://unit42.paloaltonetworks.com/active-directory-certificate-services-exploitation/), 11/05/2026.
+- CISA / FBI, [avis AA23-320A sur Scattered Spider](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a), et sa [mise à jour de juillet 2025](https://www.cisa.gov/news-events/alerts/2025/07/29/cisa-and-partners-release-updated-advisory-scattered-spider-group).
+- ASD / CISA, [Detecting and mitigating Active Directory compromises](https://www.cyber.gov.au/sites/default/files/2026-09/Detecting%20and%20mitigating%20Active%20Directory%20compromises%20(September%202026).pdf).
