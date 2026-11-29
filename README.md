@@ -87,3 +87,4 @@ Elle ne remplace ni une méthodologie DFIR ni les guides officiels (voir les ré
 - Palo Alto Networks Unit 42, [Inside AD CS Escalation](https://unit42.paloaltonetworks.com/active-directory-certificate-services-exploitation/), 11/05/2026.
 - CISA / FBI, [avis AA23-320A sur Scattered Spider](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a), et sa [mise à jour de juillet 2025](https://www.cisa.gov/news-events/alerts/2025/07/29/cisa-and-partners-release-updated-advisory-scattered-spider-group).
 - ASD / CISA, [Detecting and mitigating Active Directory compromises](https://www.cyber.gov.au/sites/default/files/2026-09/Detecting%20and%20mitigating%20Active%20Directory%20compromises%20(September%202026).pdf).
+- Microsoft Learn, [Microsoft Entra data retention](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-reports-data-retention) : durées de conservation des journaux selon la licence.
