@@ -26,7 +26,10 @@ Elle ne remplace ni une méthodologie DFIR ni les guides officiels (voir les ré
 
 ## 2. Active Directory
 
-- [ ] Réinitialiser le mot de passe du compte krbtgt **deux fois**, en laissant passer entre les deux au moins la durée de vie maximale d'un ticket (10 heures par défaut) et la réplication.
+- [ ] Réinitialiser le mot de passe du compte krbtgt **deux fois**. Deux stratégies :
+  - attendre entre les deux resets au moins la durée de vie maximale d'un TGT (10 heures par défaut) et la réplication : impact faible, mais un golden ticket reste utilisable jusqu'au second reset ;
+  - enchaîner les deux resets : le plus sûr, mais tous les TGT tombent et tous les comptes (utilisateurs, services, ordinateurs, gMSA) doivent se réauthentifier. À planifier comme une coupure.
+- [ ] Ne pas oublier les comptes krbtgt propres à chaque RODC (krbtgt_xxxxx).
 - [ ] Réinitialiser les mots de passe des comptes à privilèges et des comptes de service à privilèges ; ne pas oublier ceux "que personne n'ose toucher".
 - [ ] Rechercher les persistances dans les droits : ACL sur l'objet domaine (droits de réplication, donc DCSync), AdminSDHolder, délégations, groupes à privilèges.
 - [ ] Rechercher les clés ajoutées sur les comptes (attribut msDS-KeyCredentialLink, "shadow credentials").
@@ -86,5 +89,6 @@ Elle ne remplace ni une méthodologie DFIR ni les guides officiels (voir les ré
 - Todyl, [Stolen App Credentials, Real Access](https://www.todyl.com/blog/stolen-app-credentials-real-access-an-actor-is-signing-into-entra-id-and-azure-devops-as-your-workloads) (campagne Key Eater), 03/11/2026, mis à jour le 25/11/2026.
 - Palo Alto Networks Unit 42, [Inside AD CS Escalation](https://unit42.paloaltonetworks.com/active-directory-certificate-services-exploitation/), 11/05/2026.
 - CISA / FBI, [avis AA23-320A sur Scattered Spider](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a), et sa [mise à jour de juillet 2025](https://www.cisa.gov/news-events/alerts/2025/07/29/cisa-and-partners-release-updated-advisory-scattered-spider-group).
+- Jorge de Almeida Pinto, [What happens under the hood when resetting the password of a krbtgt account](https://jorgequestforknowledge.wordpress.com/2026/11/12/what-happens-under-the-hood-when-resetting-the-password-of-a-krbtgt-account/), 12/11/2026.
 - ASD / CISA, [Detecting and mitigating Active Directory compromises](https://www.cyber.gov.au/sites/default/files/2026-09/Detecting%20and%20mitigating%20Active%20Directory%20compromises%20(September%202026).pdf).
 - Microsoft Learn, [Microsoft Entra data retention](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-reports-data-retention) : durées de conservation des journaux selon la licence.
